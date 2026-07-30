@@ -1,52 +1,102 @@
-# MCom_Final_Project
-🍽️ FOODSTAGRAMMING AND RESTAURANT VISIT INTENTION AMONG GEN Z IN ERNAKULAM
-📖 Overview
-This research project examines how Instagram food content (Foodstagramming) influences the restaurant visit intentions of Generation Z consumers in Ernakulam, Kerala. The study explores how visual and informational aspects of food-related social media content shape consumer decision-making and dining preferences. It applies quantitative research methods to identify the factors that significantly impact restaurant visit intentions.
+# 🍽️ Foodstagramming and Restaurant Visit Intention among Gen Z in Ernakulam
 
-🎯 Objectives
-•	To examine the influence of Foodstagramming on restaurant visit intention among Gen Z.
-•	To evaluate the impact of Aesthetic Appeal, Content Credibility, Post Popularity, and Vicarious Expression on consumer behavior.
-•	To identify the most influential factors affecting restaurant visit decisions.
+## 📖 Overview
+This repository contains my postgraduate research project titled **"A Study on the Influence of Foodstagramming on Restaurant Visit Intention among Gen Z in Ernakulam"**, completed as part of the **Master of Commerce (M.Com.) in Finance & Taxation** at **Bharata Mata College, Thrikkakara**.
 
-📊 Methodology
-•	Research Design: Quantitative, Descriptive
-•	Sample Size: 120 Gen Z respondents
-•	Sampling Technique: Convenience Sampling
-•	Data Collection: Structured Questionnaire (5-Point Likert Scale)
-•	Location: Ernakulam, Kerala
+The study investigates how Instagram food content (Foodstagramming) influences the restaurant visit intentions of Generation Z consumers. Using quantitative research methods and statistical analysis, the project examines the impact of **Aesthetic Appeal, Content Credibility, Post Popularity, and Vicarious Expression** on consumer decision-making.
 
-🛠️ Tools & Technologies
-•	Microsoft Excel
-•	IBM SPSS Statistics
-•	Microsoft Word
+---
 
-📈 Data Analysis
-The study employed various statistical techniques, including:
-•	Descriptive Statistics
-•	Reliability Analysis (Cronbach's Alpha)
-•	Correlation Analysis
-•	Multiple Linear Regression
-•	Hypothesis Testing
+## 🎯 Research Objectives
+- Examine the influence of Foodstagramming on restaurant visit intention among Gen Z.
+- Analyze the effects of Aesthetic Appeal, Content Credibility, Post Popularity, and Vicarious Expression.
+- Identify the key factors influencing restaurant selection.
+- Provide insights into consumer behavior for the restaurant and digital marketing industries.
 
-🔍 Key Findings
-•	Content Credibility was the strongest predictor of restaurant visit intention.
-•	Aesthetic Appeal, Post Popularity, and Vicarious Expression also positively influenced consumer behavior.
-•	The findings indicate that authentic and visually appealing Instagram content plays a significant role in shaping dining decisions among Gen Z consumers.
+---
 
-📚 Skills Demonstrated
-•	Research Methodology
-•	Data Collection & Survey Design
-•	Statistical Analysis
-•	Data Interpretation
-•	Microsoft Excel
-•	IBM SPSS Statistics
-•	Report Writing
-•	Presentation & Research Communication
+## 📊 Research Methodology
 
-📌 Project Outcome
-The project provides valuable insights into the relationship between social media marketing and consumer behavior in the restaurant industry. It highlights how businesses can leverage credible and engaging Instagram content to attract and influence Generation Z consumers.
+| Parameter | Details |
+|-----------|---------|
+| Research Design | Quantitative & Descriptive |
+| Sample Size | 120 Respondents |
+| Target Population | Generation Z |
+| Location | Ernakulam, Kerala |
+| Sampling Technique | Convenience Sampling |
+| Data Collection | Structured Questionnaire (5-Point Likert Scale) |
 
-👩‍💼 Author
-Veena B
-M.Com. Finance & Taxation
-Bharata Mata College, Thrikkakara (2024–2026)
+---
+
+## 🛠️ Tools & Software
+- Microsoft Excel
+- IBM SPSS Statistics
+- Microsoft Word
+
+---
+
+## 📈 Statistical Techniques
+- Descriptive Statistics
+- Reliability Analysis (Cronbach's Alpha)
+- Correlation Analysis
+- Multiple Linear Regression
+- Hypothesis Testing
+
+---
+
+## 🔍 Key Findings
+- **Content Credibility** emerged as the strongest predictor of restaurant visit intention.
+- **Aesthetic Appeal**, **Post Popularity**, and **Vicarious Expression** positively influenced consumer decision-making.
+- Instagram plays a significant role in shaping dining preferences among Generation Z.
+- Authentic and visually engaging food content has a strong impact on restaurant selection.
+
+---
+
+## 📚 Skills Demonstrated
+- Research Methodology
+- Data Collection & Survey Design
+- Statistical Analysis
+- Data Interpretation
+- Consumer Behaviour Analysis
+- Microsoft Excel
+- IBM SPSS Statistics
+- Report Writing
+- Presentation Skills
+- Critical Thinking
+
+---
+
+## 🎓 Academic Information
+**Degree:** Master of Commerce (M.Com.) – Finance & Taxation  
+**Institution:** Bharata Mata College, Thrikkakara  
+**Academic Year:** 2025–2026
+
+---
+
+## 🚀 Learning Outcomes
+This project enhanced my understanding of **consumer behaviour, digital marketing, quantitative research, and statistical analysis**. It strengthened my ability to collect, analyze, and interpret data using **Microsoft Excel** and **IBM SPSS Statistics**, while improving my research, analytical thinking, report writing, and presentation skills.
+
+---
+
+## 📌 Future Scope
+- Expand the study to multiple districts or states.
+- Compare consumer behaviour across different social media platforms.
+- Explore additional demographic and behavioural variables.
+- Apply advanced predictive analytics and machine learning techniques.
+
+---
+
+## 👩‍💼 Author
+**Veena B**  
+M.Com. Finance & Taxation  
+Bharata Mata College, Thrikkakara
+
+---
+
+## 📜 License
+This repository is intended for **academic and educational purposes**. Please provide appropriate attribution if referencing or using this work.
+
+---
+
+### 🏷️ Repository Topics
+`research` `consumer-behaviour` `foodstagramming` `instagram` `social-media-marketing` `gen-z` `restaurant-marketing` `marketing-research` `data-analysis` `excel` `spss` `statistics` `quantitative-research` `business-research` `mcom-project`
